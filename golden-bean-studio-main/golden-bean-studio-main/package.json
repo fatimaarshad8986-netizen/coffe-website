@@ -1,0 +1,8 @@
+{
+  "name": "golden-bean-coffee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium coffee shop website built with React and Vite.",
+  "author": "Fatima Arshad",
+  "license": "MIT"
+}
